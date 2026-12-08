@@ -7,7 +7,7 @@ Sources and references: https://gist.github.com/LoWoop2003/b6d19df4c8932934341a8
 - **Full data (restricted):** MIMIC-IV v3.1 – https://physionet.org/content/mimiciv/3.1/
   Requires a credentialed PhysioNet account, CITI "Data or Specimens Only Research" training and signing the data use agreement.
 
-No data are included in this repository. Only Sarene Mun and Louisa Woop had credentialed access and ran the pipeline on the full data; the other team members worked with aggregated results only, in line with the PhysioNet data use agreement.
+No data are included in this repository. Only Sarene Mun and Louisa Woop had credentialed access and ran the pipeline on the full data; Timon Münster and Florian Staaden worked with aggregated results only, in line with the PhysioNet data use agreement.
 
 ## Setup
 1. Download the data and copy `config/paths.example.R` to `config/paths.R`.
