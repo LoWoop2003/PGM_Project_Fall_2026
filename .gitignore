@@ -1,0 +1,35 @@
+# ---- MIMIC data: NEVER commit (PhysioNet DUA) ----
+data/
+*.duckdb
+*.duckdb.wal
+*.csv
+*.csv.gz
+*.parquet
+*.rds
+*.RData
+*.Rdata
+results/patient_level/
+
+# Local paths
+config/paths.R
+
+# Local-only notes (not shared)
+docs/ROADMAP.md
+
+# R / RStudio
+.Rhistory
+.Rproj.user/
+.httr-oauth
+renv/library/
+renv/staging/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+data/
+results/checkpoints/
+*.rds
+*.duckdb
+*.wal
